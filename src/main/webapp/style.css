@@ -1,0 +1,2030 @@
+.model-3,
+.model-3 * {
+  box-sizing: border-box;
+}
+.model-3 {
+  background: #ffffff;
+  height: 8962px;
+  position: relative;
+  overflow: hidden;
+}
+.medi-connect {
+  color: #679735;
+  text-align: left;
+  font-family: "OpenSans-Bold", sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  position: absolute;
+  left: 158px;
+  top: 69px;
+  width: 280px;
+  height: 62px;
+}
+.mediconnect-1 {
+  width: 408px;
+  height: 223px;
+  position: absolute;
+  left: -95px;
+  top: 8560px;
+  overflow: hidden;
+}
+.vector {
+  width: 4.38%;
+  height: 6.37%;
+  position: absolute;
+  right: 55.18%;
+  left: 40.45%;
+  bottom: 58.67%;
+  top: 34.96%;
+  overflow: visible;
+}
+.clip-path-group {
+  height: auto;
+  position: absolute;
+  left: 124.3px;
+  top: 77.91px;
+  overflow: visible;
+}
+.vector2 {
+  width: 6.2%;
+  height: 9%;
+  position: absolute;
+  right: 57.6%;
+  left: 36.2%;
+  bottom: 63.84%;
+  top: 27.16%;
+  overflow: visible;
+}
+.ri-contacts-fill {
+  width: 5.88%;
+  height: 24px;
+  position: absolute;
+  right: 3.19%;
+  left: 90.93%;
+  top: 185px;
+  overflow: hidden;
+  aspect-ratio: 1;
+}
+.medi-connect2 {
+  color: #679735;
+  text-align: left;
+  font-family: "OpenSans-Bold", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  position: absolute;
+  left: 204px;
+  top: 81px;
+}
+.home-about-us-blog {
+  color: #000000;
+  text-align: left;
+  font-family: "OpenSans-Regular", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  position: absolute;
+  left: 597px;
+  top: 71px;
+}
+.transforming-healthcare-through-simplicity {
+  text-align: left;
+  font-family: "OpenSans-Bold", sans-serif;
+  font-size: 64px;
+  font-weight: 700;
+  position: absolute;
+  left: 96px;
+  top: 278px;
+  width: 649px;
+}
+.transforming-healthcare-through-simplicity-span {
+  color: #000000;
+}
+.transforming-healthcare-through-simplicity-span2 {
+  color: #679735;
+}
+.one-platform-for-smarter-hospital-operations-and-better-care {
+  color: rgba(0, 0, 0, 0.66);
+  text-align: left;
+  font-family: "OpenSans-SemiBold", sans-serif;
+  font-size: 32px;
+  font-weight: 600;
+  position: absolute;
+  left: 96px;
+  top: 594px;
+  width: 621px;
+}
+.rectangle-8 {
+  background: #727eb7;
+  border-radius: 39px;
+  width: 366px;
+  height: 96px;
+  position: absolute;
+  left: 109px;
+  top: 771px;
+}
+.get-appointment {
+  color: #ffffff;
+  text-align: left;
+  font-family: "OpenSans-Bold", sans-serif;
+  font-size: 24px;
+  font-weight: 700;
+  position: absolute;
+  left: 227px;
+  top: 802px;
+}
+.ellipse-1 {
+  background: #ffffff;
+  border-radius: 50%;
+  width: 86.86px;
+  height: 81.12px;
+  position: absolute;
+  left: 118px;
+  top: 779.58px;
+  transform-origin: 0 0;
+  transform: rotate(-1.043deg) scale(1, 1);
+}
+.arrow-1 {
+  width: 36.06px;
+  height: 0px;
+  position: absolute;
+  left: 143.99px;
+  top: 821.28px;
+  transform: translate(-0.06px, -9.98px);
+  overflow: visible;
+}
+.login {
+  color: #ffffff;
+  text-align: left;
+  font-family: "OpenSans-SemiBold", sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  position: absolute;
+  left: 1118px;
+  top: 83px;
+}
+.group-11 {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-11 {
+  background: #679735;
+  border-radius: 37px;
+  opacity: 0.7;
+  width: 188px;
+  height: 109px;
+  position: absolute;
+  left: 447px;
+  top: 993px;
+}
+.greetings-how-are-you {
+  color: #280303;
+  text-align: left;
+  font-family: "OpenSans-SemiBold", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  position: absolute;
+  left: 477px;
+  top: 1012px;
+  width: 125px;
+  height: 48px;
+}
+._10-57-am {
+  color: #000000;
+  text-align: left;
+  font-family: "OpenSans-SemiBold", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  opacity: 0.7;
+  position: absolute;
+  left: 530px;
+  top: 1073px;
+}
+.rectangle-12 {
+  background: #679735;
+  border-radius: 8px;
+  opacity: 0.7;
+  width: 52px;
+  height: 48px;
+  position: absolute;
+  left: 631px;
+  top: 1078px;
+}
+.image-2025-12-03-t-105353-405-1 {
+  border-radius: 4px;
+  width: 47px;
+  height: 48px;
+  position: absolute;
+  left: 636px;
+  top: 1078px;
+  object-fit: cover;
+  aspect-ratio: 47/48;
+}
+.mdi-tick {
+  width: 22px;
+  height: 21px;
+  position: absolute;
+  left: 597px;
+  top: 1067px;
+  overflow: hidden;
+  aspect-ratio: 22/21;
+}
+.vector3 {
+  width: 63.06%;
+  height: 49.67%;
+  position: absolute;
+  right: 24.32%;
+  left: 12.61%;
+  bottom: 18.52%;
+  top: 31.81%;
+  overflow: visible;
+}
+.mdi-tick2 {
+  width: 100%;
+  height: 21px;
+  position: absolute;
+  right: -27.27%;
+  left: 27.27%;
+  top: 1px;
+  overflow: visible;
+  aspect-ratio: 22/21;
+}
+.group-12 {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-18 {
+  background: #679735;
+  border-radius: 8px;
+  opacity: 0.7;
+  width: 52px;
+  height: 48px;
+  position: absolute;
+  left: 184px;
+  top: 1109px;
+}
+.rectangle-14 {
+  background: #7864c9;
+  border-radius: 23px;
+  opacity: 0.3;
+  width: 431px;
+  height: 97px;
+  position: absolute;
+  left: 183px;
+  top: 1157px;
+}
+.mdi-tick3 {
+  width: 22px;
+  height: 21px;
+  position: absolute;
+  left: 535px;
+  top: 1222px;
+  overflow: hidden;
+  aspect-ratio: 22/21;
+}
+.vector4 {
+  width: 63.06%;
+  height: 49.67%;
+  position: absolute;
+  right: 24.32%;
+  left: 12.61%;
+  bottom: 18.52%;
+  top: 31.81%;
+  overflow: visible;
+}
+.mdi-tick4 {
+  width: 100%;
+  height: 21px;
+  position: absolute;
+  right: -27.27%;
+  left: 27.27%;
+  top: 1px;
+  overflow: visible;
+  aspect-ratio: 22/21;
+}
+._11-34-am {
+  color: #000000;
+  text-align: left;
+  font-family: "OpenSans-SemiBold", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  opacity: 0.7;
+  position: absolute;
+  left: 466px;
+  top: 1224px;
+  width: 87px;
+}
+.hi-i-feel-bad-i-swallow-badly {
+  color: #000000;
+  text-align: left;
+  font-family: "OpenSans-SemiBold", sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  position: absolute;
+  left: 226px;
+  top: 1177px;
+}
+.rectangle-16 {
+  background: #2f2569;
+  border-radius: 11px;
+  width: 64px;
+  height: 33px;
+  position: absolute;
+  left: 204px;
+  top: 1248px;
+}
+._5 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "OpenSans-SemiBold", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  position: absolute;
+  left: 243px;
+  top: 1255px;
+}
+.image-2025-12-17-t-114426-792-4 {
+  width: 46px;
+  height: 50px;
+  position: absolute;
+  left: 190px;
+  top: 1107px;
+  object-fit: cover;
+  aspect-ratio: 46/50;
+}
+.mask-group {
+  width: 25px;
+  height: 30.99px;
+  position: absolute;
+  left: 378px;
+  top: 1176.69px;
+  overflow: visible;
+}
+.group {
+  width: 29.37px;
+  height: 26.58px;
+  position: absolute;
+  left: 207.64px;
+  top: 1250.67px;
+  overflow: visible;
+}
+.group-13 {
+  position: absolute;
+  inset: 0;
+}
+.group-9 {
+  width: 52px;
+  height: 49px;
+  position: static;
+}
+.rectangle-19 {
+  background: #679735;
+  border-radius: 8px;
+  opacity: 0.7;
+  width: 52px;
+  height: 48px;
+  position: absolute;
+  left: 788px;
+  top: 1409px;
+}
+.image-2025-12-03-t-105353-405-2 {
+  border-radius: 4px;
+  width: 47px;
+  height: 48px;
+  position: absolute;
+  left: 793px;
+  top: 1408px;
+  object-fit: cover;
+  aspect-ratio: 47/48;
+}
+.group-8 {
+  width: 423px;
+  height: 109px;
+  position: static;
+}
+.rectangle-17 {
+  background: #679735;
+  border-radius: 30px;
+  opacity: 0.7;
+  width: 423px;
+  height: 109px;
+  position: absolute;
+  left: 378px;
+  top: 1307px;
+}
+.ellipse-2 {
+  background: #679735;
+  border-radius: 50%;
+  width: 77px;
+  height: 73px;
+  position: absolute;
+  left: 399px;
+  top: 1326px;
+}
+.polygon-1 {
+  border-radius: 0px;
+  width: 64.84px;
+  height: 60.71px;
+  position: absolute;
+  left: 468px;
+  top: 1329.28px;
+  overflow: visible;
+}
+.clip-path-group2 {
+  width: 282px;
+  height: 68.98px;
+  position: absolute;
+  left: 468px;
+  top: 1321.66px;
+  overflow: visible;
+}
+.mdi-tick5 {
+  width: 22px;
+  height: 21px;
+  position: absolute;
+  left: 766px;
+  top: 1391px;
+  overflow: visible;
+  aspect-ratio: 22/21;
+}
+._12-11-am {
+  color: #53524e;
+  text-align: left;
+  font-family: "OpenSans-SemiBold", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  position: absolute;
+  left: 703px;
+  top: 1393px;
+  width: 63px;
+  height: 19px;
+}
+._0-32 {
+  color: #53524e;
+  text-align: left;
+  font-family: "OpenSans-SemiBold", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  position: absolute;
+  left: 755px;
+  top: 1349px;
+  width: 95px;
+}
+.group-14 {
+  height: auto;
+  position: absolute;
+  left: 561.07px;
+  top: 1007.74px;
+  transform: translate(-4.07px, 0px);
+  overflow: visible;
+}
+.vcmsg-1 {
+  width: 1920px;
+  height: 1080px;
+  position: absolute;
+  left: -2589px;
+  top: -1584px;
+  overflow: hidden;
+}
+.vector5 {
+  width: 120%;
+  height: 120%;
+  position: absolute;
+  right: -10%;
+  left: -10%;
+  bottom: -10%;
+  top: -10%;
+  overflow: visible;
+}
+.vector6 {
+  width: 120%;
+  height: 120%;
+  position: absolute;
+  right: -10%;
+  left: -10%;
+  bottom: -10%;
+  top: -10%;
+  overflow: visible;
+}
+.vector7 {
+  width: 4.38%;
+  height: 6.37%;
+  position: absolute;
+  right: 80.79%;
+  left: 14.84%;
+  bottom: 78.13%;
+  top: 15.5%;
+  overflow: visible;
+}
+.clip-path-group3 {
+  height: auto;
+  position: absolute;
+  left: 93.19px;
+  top: 166.67px;
+  overflow: visible;
+}
+.vector8 {
+  width: 6.2%;
+  height: 9%;
+  position: absolute;
+  right: 83.21%;
+  left: 10.59%;
+  bottom: 83.3%;
+  top: 7.7%;
+  overflow: visible;
+}
+.group-3 {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-1 {
+  background: #ffffff;
+  border-radius: 66.5px;
+  border-style: solid;
+  border-color: #ffffff;
+  border-width: 4px;
+  width: 190px;
+  height: 61px;
+  position: absolute;
+  left: 1221px;
+  top: 70px;
+}
+.sign-up {
+  color: #679735;
+  text-align: left;
+  font-family: "OpenSans-SemiBold", sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  position: absolute;
+  left: 1293px;
+  top: 82px;
+}
+.vector9 {
+  width: 1.81%;
+  height: 0.3%;
+  position: absolute;
+  right: 11.88%;
+  left: 86.32%;
+  bottom: 98.72%;
+  top: 0.98%;
+  overflow: visible;
+}
+.emoji-1 {
+  width: 1920px;
+  height: 1080px;
+  position: absolute;
+  left: -2680px;
+  top: 0px;
+  overflow: hidden;
+}
+.vector10 {
+  width: 120%;
+  height: 120%;
+  position: absolute;
+  right: -10%;
+  left: -10%;
+  bottom: -10%;
+  top: -10%;
+  overflow: visible;
+}
+.vector11 {
+  width: 120%;
+  height: 120%;
+  position: absolute;
+  right: -10%;
+  left: -10%;
+  bottom: -10%;
+  top: -10%;
+  overflow: visible;
+}
+.vector12 {
+  width: 4.38%;
+  height: 6.37%;
+  position: absolute;
+  right: 80.79%;
+  left: 14.84%;
+  bottom: 78.13%;
+  top: 15.5%;
+  overflow: visible;
+}
+.clip-path-group4 {
+  height: auto;
+  position: absolute;
+  left: 93.19px;
+  top: 166.67px;
+  overflow: visible;
+}
+.vector13 {
+  width: 6.2%;
+  height: 9%;
+  position: absolute;
+  right: 83.21%;
+  left: 10.59%;
+  bottom: 83.3%;
+  top: 7.7%;
+  overflow: visible;
+}
+.clip-path-group5 {
+  height: auto;
+  position: absolute;
+  left: 497.17px;
+  top: 63.54px;
+  overflow: visible;
+}
+.clip-path-group6 {
+  height: auto;
+  position: absolute;
+  left: 1048px;
+  top: 96.05px;
+  overflow: visible;
+}
+.group-142 {
+  height: auto;
+  position: absolute;
+  left: 182.93px;
+  top: 452.35px;
+  overflow: visible;
+}
+.group-18 {
+  position: absolute;
+  inset: 0;
+}
+.group-15 {
+  width: 952px;
+  height: 1280.63px;
+  position: static;
+}
+.ellipse-3 {
+  opacity: 0.7;
+  width: 46.5px;
+  height: 48.05px;
+  position: absolute;
+  left: 1137.5px;
+  top: 84.08px;
+  overflow: visible;
+}
+.vector-2 {
+  width: 795.82px;
+  height: 1280.63px;
+  position: absolute;
+  left: 674px;
+  top: 0px;
+  overflow: visible;
+}
+.mask-group2 {
+  width: 795.82px;
+  height: 1280.63px;
+  position: absolute;
+  left: 674px;
+  top: 0px;
+  overflow: visible;
+}
+.image-3 {
+  width: 774.51px;
+  height: 427.7px;
+  position: absolute;
+  left: 851.49px;
+  top: 278.41px;
+  object-fit: cover;
+  aspect-ratio: 774.51/427.7;
+}
+.group-6 {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-192 {
+  background: rgba(217, 217, 217, 0.81);
+  border-radius: 26px;
+  width: 174px;
+  height: 169px;
+  position: absolute;
+  left: 821px;
+  top: 399px;
+}
+.group-7 {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-21 {
+  background: #727eb7;
+  border-radius: 32px;
+  width: 201px;
+  height: 128px;
+  position: absolute;
+  left: 840px;
+  top: 1051px;
+}
+.rectangle-20 {
+  background: #d9d9d9;
+  border-radius: 32px;
+  width: 191px;
+  height: 193px;
+  position: absolute;
+  left: 845px;
+  top: 901px;
+}
+.dr-mary {
+  color: #ffffff;
+  text-align: left;
+  font-family: "OpenSans-SemiBold", sans-serif;
+  font-size: 32px;
+  font-weight: 600;
+  position: absolute;
+  left: 874px;
+  top: 1108px;
+}
+.brunette-doctor-with-glasses-stethoscope-1 {
+  border-radius: 50px;
+  width: 195px;
+  height: 209px;
+  position: absolute;
+  left: 840px;
+  top: 893px;
+  object-fit: cover;
+  aspect-ratio: 195/209;
+}
+.login2 {
+  color: #ffffff;
+  text-align: left;
+  font-family: "OpenSans-SemiBold", sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  position: absolute;
+  left: 1106px;
+  top: 75px;
+}
+.rectangle-13 {
+  background: #ffffff;
+  border-radius: 66.5px;
+  border-style: solid;
+  border-color: #ffffff;
+  border-width: 4px;
+  width: 196px;
+  height: 63.74px;
+  position: absolute;
+  left: 1192px;
+  top: 58px;
+}
+.sign-up2 {
+  color: #679735;
+  text-align: left;
+  font-family: "OpenSans-SemiBold", sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  position: absolute;
+  left: 1266.27px;
+  top: 70.54px;
+  width: 90.78px;
+  height: 34.48px;
+}
+.ellipse-4 {
+  background: #95b772;
+  border-radius: 50%;
+  width: 59px;
+  height: 54px;
+  position: absolute;
+  left: 1198px;
+  top: 62px;
+}
+.group-17 {
+  height: auto;
+  position: absolute;
+  left: 1202px;
+  top: 71px;
+  overflow: visible;
+}
+.image-2025-12-17-t-141220-508-1 {
+  border-radius: 25px;
+  width: 160px;
+  height: 184px;
+  position: absolute;
+  left: 828px;
+  top: 392px;
+  object-fit: cover;
+  aspect-ratio: 160/184;
+}
+.rectangle-22 {
+  background: rgba(103, 151, 53, 0.62);
+  border-radius: 48px;
+  width: 1183px;
+  height: 318px;
+  position: absolute;
+  left: 153px;
+  top: 1512px;
+}
+.find-your-perfect-doctor {
+  color: #ffffff;
+  text-align: left;
+  font-family: "OpenSans-SemiBold", sans-serif;
+  font-size: 48px;
+  font-weight: 600;
+  position: absolute;
+  left: 418px;
+  top: 1560px;
+}
+.rectangle-23 {
+  background: #ffffff;
+  width: 984px;
+  height: 73px;
+  position: absolute;
+  left: 259px;
+  top: 1689px;
+}
+.unnamed-2 {
+  width: 715px;
+  height: 390px;
+  position: absolute;
+  left: 73px;
+  top: 2122px;
+  object-fit: cover;
+  aspect-ratio: 715/390;
+}
+.material-symbols-search {
+  width: 58px;
+  height: 58px;
+  position: absolute;
+  left: 339px;
+  top: 1697px;
+  transform: translate(-58px, 0px);
+  overflow: visible;
+  aspect-ratio: 1;
+}
+.rectangle-24 {
+  background: #679735;
+  border-radius: 31px;
+  width: 194px;
+  height: 63px;
+  position: absolute;
+  left: 1027px;
+  top: 1694px;
+}
+.submit-now {
+  color: #ffffff;
+  text-align: left;
+  font-family: "OpenSans-SemiBold", sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  position: absolute;
+  left: 1052px;
+  top: 1709px;
+  width: 159px;
+  height: 34px;
+}
+.book-appointment-online {
+  color: #679735;
+  text-align: left;
+  font-family: "OpenSans-SemiBold", sans-serif;
+  font-size: 40px;
+  font-weight: 600;
+  position: absolute;
+  left: 801px;
+  top: 2049px;
+  width: 661px;
+  height: 146px;
+}
+.real-time-appointment-calendar {
+  color: #53524e;
+  text-align: left;
+  font-family: "OpenSans-SemiBold", sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  position: absolute;
+  left: 906px;
+  top: 2162px;
+}
+._49-total-appointments-tracked {
+  color: #53524e;
+  text-align: left;
+  font-family: "OpenSans-SemiBold", sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  position: absolute;
+  left: 906px;
+  top: 2252px;
+}
+._21-upcoming-38-pending-appointments {
+  color: #53524e;
+  text-align: left;
+  font-family: "OpenSans-SemiBold", sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  position: absolute;
+  left: 906px;
+  top: 2345px;
+  width: 546px;
+}
+.automated-sms-email-notifications {
+  color: #53524e;
+  text-align: left;
+  font-family: "OpenSans-SemiBold", sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  position: absolute;
+  left: 906px;
+  top: 2449px;
+}
+.group-19 {
+  position: absolute;
+  inset: 0;
+}
+.rectangle-25 {
+  background: #679735;
+  border-radius: 33px;
+  width: 106px;
+  height: 105px;
+  position: absolute;
+  left: 788px;
+  top: 1918px;
+}
+.fe-calendar {
+  width: 56px;
+  height: 56px;
+  position: absolute;
+  left: 812px;
+  top: 1941px;
+  overflow: visible;
+  aspect-ratio: 1;
+}
+.vector14 {
+  width: 2.71%;
+  height: 0.5%;
+  position: absolute;
+  right: 38.4%;
+  left: 58.89%;
+  bottom: 75.38%;
+  top: 24.12%;
+  overflow: visible;
+}
+.vector15 {
+  width: 2.71%;
+  height: 0.5%;
+  position: absolute;
+  right: 38.4%;
+  left: 58.89%;
+  bottom: 74.38%;
+  top: 25.12%;
+  overflow: visible;
+}
+.vector16 {
+  width: 2.71%;
+  height: 0.5%;
+  position: absolute;
+  right: 38.4%;
+  left: 58.89%;
+  bottom: 73.34%;
+  top: 26.16%;
+  overflow: visible;
+}
+.vector17 {
+  width: 2.71%;
+  height: 0.5%;
+  position: absolute;
+  right: 38.4%;
+  left: 58.89%;
+  bottom: 72.2%;
+  top: 27.3%;
+  overflow: visible;
+}
+.unnamed-4 {
+  width: 750px;
+  height: 1014px;
+  position: absolute;
+  left: 66px;
+  top: 3359px;
+  object-fit: cover;
+  aspect-ratio: 750/1014;
+}
+.group-22 {
+  position: absolute;
+  inset: 0;
+}
+.unnamed-3 {
+  border-radius: 27px;
+  width: 805px;
+  height: 408px;
+  position: absolute;
+  left: 597px;
+  top: 2783px;
+  object-fit: cover;
+  aspect-ratio: 805/408;
+}
+.group-21 {
+  width: 106px;
+  height: 105px;
+  position: absolute;
+  left: 73px;
+  top: 2606px;
+  overflow: visible;
+}
+.track-all-appointments {
+  color: #679735;
+  text-align: left;
+  font-family: "OpenSans-SemiBold", sans-serif;
+  font-size: 40px;
+  font-weight: 600;
+  position: absolute;
+  left: 72px;
+  top: 2752px;
+  width: 543px;
+  height: 62px;
+}
+.vector18 {
+  width: 2.71%;
+  height: 0.5%;
+  position: absolute;
+  right: 93.06%;
+  left: 4.24%;
+  bottom: 67.78%;
+  top: 31.71%;
+  overflow: visible;
+}
+.vector19 {
+  width: 2.71%;
+  height: 0.5%;
+  position: absolute;
+  right: 93.06%;
+  left: 4.24%;
+  bottom: 66.63%;
+  top: 32.86%;
+  overflow: visible;
+}
+.vector20 {
+  width: 2.71%;
+  height: 0.5%;
+  position: absolute;
+  right: 93.06%;
+  left: 4.24%;
+  bottom: 65.62%;
+  top: 33.88%;
+  overflow: visible;
+}
+.vector21 {
+  width: 2.71%;
+  height: 0.5%;
+  position: absolute;
+  right: 93.06%;
+  left: 4.24%;
+  bottom: 64.6%;
+  top: 34.89%;
+  overflow: visible;
+}
+.appointment-distribution-pie-chart {
+  color: #53524e;
+  text-align: left;
+  font-family: "OpenSans-SemiBold", sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  position: absolute;
+  left: 121px;
+  top: 2849px;
+}
+.overview-bar-chart-for-trends {
+  color: #53524e;
+  text-align: left;
+  font-family: "OpenSans-SemiBold", sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  position: absolute;
+  left: 121px;
+  top: 2951px;
+}
+.confirmed-pending-status-tracking {
+  color: #53524e;
+  text-align: left;
+  font-family: "OpenSans-SemiBold", sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  position: absolute;
+  left: 120px;
+  top: 3043.54px;
+  transform-origin: 0 0;
+  transform: rotate(-1.149deg) scale(1, 1);
+}
+.rectangle-29 {
+  background: rgba(217, 217, 217, 0.49);
+  border-radius: 22px;
+  width: 461px;
+  height: 79px;
+  position: absolute;
+  left: 109px;
+  top: 3105px;
+}
+.quick-access-to-appointment-details {
+  color: #53524e;
+  text-align: left;
+  font-family: "OpenSans-SemiBold", sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  position: absolute;
+  left: 120px;
+  top: 3128px;
+}
+.mdi-tick-circle {
+  width: 24px;
+  height: 24px;
+  position: absolute;
+  left: 379px;
+  top: 2837px;
+  overflow: hidden;
+  aspect-ratio: 1;
+}
+.rectangle-27 {
+  background: #679735;
+  border-radius: 22px;
+  width: 111px;
+  height: 100px;
+  position: absolute;
+  left: 892px;
+  top: 3309px;
+}
+.fluent-form-new-24-regular {
+  width: 62px;
+  height: 62px;
+  position: absolute;
+  left: 917px;
+  top: 3328px;
+  overflow: visible;
+  aspect-ratio: 1;
+}
+.digital-medical-records {
+  color: #679735;
+  text-align: left;
+  font-family: "OpenSans-SemiBold", sans-serif;
+  font-size: 40px;
+  font-weight: 600;
+  position: absolute;
+  left: 875px;
+  top: 3433px;
+}
+.smart-electronic-medical-records-with-secure-access-built-for-modern-healthcare-team {
+  color: #53524e;
+  text-align: left;
+  font-family: "OpenSans-SemiBold", sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  position: absolute;
+  left: 880px;
+  top: 3507px;
+  width: 461px;
+}
+.rectangle-28 {
+  background: #95b772;
+  border-radius: 215px;
+  width: 590.98px;
+  height: 610.04px;
+  position: absolute;
+  left: 998.66px;
+  top: 3682px;
+  box-shadow: 0px 25px 4px 0px rgba(217, 217, 217, 0.81);
+  transform-origin: 0 0;
+  transform: rotate(0.344deg) scale(1, 1);
+}
+.image-2025-12-17-t-165542-607-1 {
+  border-radius: 9px;
+  width: 497px;
+  height: 480px;
+  position: absolute;
+  left: 1043px;
+  top: 3812px;
+  object-fit: cover;
+  aspect-ratio: 497/480;
+}
+.ellipse-5 {
+  background: #d9d9d9;
+  border-radius: 50%;
+  width: 144px;
+  height: 142px;
+  position: absolute;
+  left: 1043px;
+  top: 4250px;
+}
+.image-2025-12-17-t-123039-032-1 {
+  border-radius: 29px;
+  width: 124px;
+  height: 124px;
+  position: absolute;
+  left: 1053px;
+  top: 4250px;
+  object-fit: cover;
+  aspect-ratio: 1;
+}
+.rounded-rectangle {
+  background: #727eb7;
+  border-radius: 18px;
+  width: 129px;
+  height: 36px;
+  position: absolute;
+  left: 1050px;
+  top: 4356px;
+}
+.dr-john {
+  color: #fef8f8;
+  text-align: left;
+  font-family: "OpenSans-SemiBold", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  position: absolute;
+  left: 1072px;
+  top: 4360px;
+}
+.rectangle-30 {
+  background: #95b772;
+  width: 1511px;
+  height: 415px;
+  position: absolute;
+  left: -36px;
+  top: 4513px;
+}
+.rectangle-31 {
+  background: #ffffff;
+  border-radius: 63.5px;
+  width: 296px;
+  height: 92px;
+  position: absolute;
+  left: 293px;
+  top: 4776px;
+}
+.sign-up-now {
+  color: #679735;
+  text-align: left;
+  font-family: "OpenSans-Bold", sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  position: absolute;
+  left: 330px;
+  top: 4797px;
+}
+.image-2025-12-17-t-171326-284-1 {
+  width: 758px;
+  height: 598px;
+  position: absolute;
+  left: 782px;
+  top: 4330px;
+  object-fit: cover;
+  aspect-ratio: 758/598;
+}
+.ready-to-experience-seamless-healthcare {
+  color: #fdfdfd;
+  text-align: left;
+  font-family: "OpenSans-SemiBold", sans-serif;
+  font-size: 48px;
+  font-weight: 600;
+  position: absolute;
+  left: 82px;
+  top: 4605px;
+  width: 947px;
+  height: 147px;
+}
+.rectangle-32 {
+  background: #95b772;
+  border-radius: 62px;
+  width: 460px;
+  height: 450px;
+  position: absolute;
+  left: 148px;
+  top: 5249px;
+}
+.rectangle-33 {
+  background: #95b772;
+  border-radius: 62px;
+  width: 460px;
+  height: 450px;
+  position: absolute;
+  left: 799px;
+  top: 5249px;
+}
+.rectangle-35 {
+  background: #95b772;
+  border-radius: 62px;
+  width: 460px;
+  height: 450px;
+  position: absolute;
+  left: 799px;
+  top: 5816px;
+}
+.rectangle-36 {
+  background: #95b772;
+  border-radius: 62px;
+  width: 460px;
+  height: 450px;
+  position: absolute;
+  left: 117px;
+  top: 5792px;
+}
+.ellipse-6 {
+  background: #ffffff;
+  border-radius: 50%;
+  width: 189px;
+  height: 173px;
+  position: absolute;
+  left: 104px;
+  top: 5196px;
+}
+.ellipse-7 {
+  background: #ffffff;
+  border-radius: 50%;
+  width: 160px;
+  height: 157px;
+  position: absolute;
+  left: 757px;
+  top: 5196px;
+}
+.ellipse-8 {
+  background: #ffffff;
+  border-radius: 50%;
+  width: 189px;
+  height: 173px;
+  position: absolute;
+  left: 104px;
+  top: 5766px;
+}
+.doctors-day-handsome-brunette-cute-guy-medical-gown-with-hands-pocket-1 {
+  border-radius: 136px;
+  width: 163px;
+  height: 157px;
+  position: absolute;
+  left: 117px;
+  top: 5196px;
+  object-fit: cover;
+  aspect-ratio: 163/157;
+}
+.powerful-features-for-modern-healthcare {
+  color: #000000;
+  text-align: left;
+  font-family: "OpenSans-Bold", sans-serif;
+  font-size: 64px;
+  font-weight: 700;
+  position: absolute;
+  left: 70px;
+  top: 5024px;
+  width: 1370px;
+  height: 222px;
+}
+.doctor-nurse-management {
+  color: #ffffff;
+  text-align: left;
+  font-family: "OpenSans-Bold", sans-serif;
+  font-size: 48px;
+  font-weight: 700;
+  position: absolute;
+  left: 201px;
+  top: 5382px;
+  width: 370px;
+}
+.smart-tools-to-schedule-track-and-manage-your-medical-team-efficiently {
+  color: #fef8f8;
+  text-align: left;
+  font-family: "OpenSans-SemiBold", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  position: absolute;
+  left: 201px;
+  top: 5533px;
+  width: 348px;
+}
+.smart-appointment-system {
+  color: #ffffff;
+  text-align: left;
+  font-family: "OpenSans-Bold", sans-serif;
+  font-size: 48px;
+  font-weight: 700;
+  position: absolute;
+  left: 856px;
+  top: 5366px;
+  width: 447px;
+  height: 215px;
+}
+.boost-efficiency-and-patient-satisfaction {
+  color: #ffffff;
+  text-align: left;
+  font-family: "OpenSans-SemiBold", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  position: absolute;
+  left: 856px;
+  top: 5581px;
+  width: 350px;
+}
+.patient-management {
+  color: #ffffff;
+  text-align: left;
+  font-family: "OpenSans-Bold", sans-serif;
+  font-size: 48px;
+  font-weight: 700;
+  position: absolute;
+  left: 217px;
+  top: 5943px;
+  width: 369px;
+  height: 147px;
+}
+.minimize-paperwork-and-reduce-administrative-errors {
+  color: #ffffff;
+  text-align: left;
+  font-family: "OpenSans-SemiBold", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  position: absolute;
+  left: 217px;
+  top: 6097px;
+  width: 302px;
+}
+.secure-data-management {
+  color: #ffffff;
+  text-align: left;
+  font-family: "OpenSans-Bold", sans-serif;
+  font-size: 48px;
+  font-weight: 700;
+  position: absolute;
+  left: 840px;
+  top: 5943px;
+  width: 366px;
+}
+.hipaa-compliant-data-storage-with-advanced-encryption-role-based-access-control-and-complete-audit-trails {
+  color: #ffffff;
+  text-align: left;
+  font-family: "OpenSans-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: absolute;
+  left: 840px;
+  top: 6097px;
+  width: 388px;
+}
+.woman-with-illness-sitting-upright-hospital-bed-recieving-intravenous-treatment-from-iv-drip-line-connected-monitor-measuring-vitals-ill-patient-treated-with-saline-hydration-1 {
+  border-radius: 157px;
+  width: 176px;
+  height: 188px;
+  position: absolute;
+  left: 108px;
+  top: 5738px;
+  object-fit: cover;
+  aspect-ratio: 176/188;
+}
+.female-receptionist-work-elegant-suit-1 {
+  border-radius: 351px;
+  width: 156px;
+  height: 159px;
+  position: absolute;
+  left: 754px;
+  top: 5185px;
+  object-fit: cover;
+  aspect-ratio: 156/159;
+}
+.ellipse-9 {
+  background: #ffffff;
+  border-radius: 50%;
+  width: 172px;
+  height: 159px;
+  position: absolute;
+  left: 769px;
+  top: 5766px;
+}
+.front-view-smiley-man-holding-laptop-1 {
+  border-radius: 481px;
+  width: 154px;
+  height: 162px;
+  position: absolute;
+  left: 779px;
+  top: 5751px;
+  object-fit: cover;
+  aspect-ratio: 154/162;
+}
+.real-time-statistics-from-medi-connect-platform {
+  color: #53524e;
+  text-align: left;
+  font-family: "OpenSans-SemiBold", sans-serif;
+  font-size: 24px;
+  font-weight: 600;
+  position: absolute;
+  left: 428px;
+  top: 6507px;
+  width: 1053px;
+  height: 28px;
+}
+.rectangle-37 {
+  background: rgba(114, 126, 183, 0.21);
+  border-radius: 27px;
+  width: 306px;
+  height: 407px;
+  position: absolute;
+  left: 80px;
+  top: 6585px;
+}
+.rectangle-38 {
+  background: rgba(114, 126, 183, 0.21);
+  border-radius: 27px;
+  width: 306px;
+  height: 407px;
+  position: absolute;
+  left: 414px;
+  top: 6581px;
+}
+.rectangle-39 {
+  background: rgba(114, 126, 183, 0.21);
+  border-radius: 27px;
+  width: 306px;
+  height: 407px;
+  position: absolute;
+  left: 732px;
+  top: 6581px;
+}
+.rectangle-40 {
+  background: rgba(114, 126, 183, 0.21);
+  border-radius: 27px;
+  width: 306px;
+  height: 407px;
+  position: absolute;
+  left: 1066px;
+  top: 6581px;
+}
+._300 {
+  color: #000000;
+  text-align: left;
+  font-family: "OpenSans-Bold", sans-serif;
+  font-size: 64px;
+  font-weight: 700;
+  position: absolute;
+  left: 1112px;
+  top: 6627px;
+}
+.our-impact-in-numbers {
+  color: #727eb7;
+  text-align: left;
+  font-family: "OpenSans-Bold", sans-serif;
+  font-size: 64px;
+  font-weight: 700;
+  position: absolute;
+  left: 326px;
+  top: 6374px;
+}
+._99 {
+  color: #000000;
+  text-align: left;
+  font-family: "OpenSans-Bold", sans-serif;
+  font-size: 64px;
+  font-weight: 700;
+  position: absolute;
+  left: 170px;
+  top: 6635px;
+  width: 216px;
+  height: 79px;
+}
+._1000 {
+  color: #000000;
+  text-align: left;
+  font-family: "OpenSans-Bold", sans-serif;
+  font-size: 64px;
+  font-weight: 700;
+  position: absolute;
+  left: 475px;
+  top: 6627px;
+}
+._500 {
+  color: #000000;
+  text-align: left;
+  font-family: "OpenSans-Bold", sans-serif;
+  font-size: 64px;
+  font-weight: 700;
+  position: absolute;
+  left: 803px;
+  top: 6627px;
+}
+.doctor-15752940-1 {
+  width: 126px;
+  height: 138px;
+  position: absolute;
+  left: 170px;
+  top: 6800px;
+  overflow: hidden;
+}
+.layer {
+  width: 87.5%;
+  height: 87.5%;
+  position: absolute;
+  right: 6.25%;
+  left: 6.25%;
+  bottom: 6.25%;
+  top: 6.25%;
+  overflow: visible;
+}
+.nurse-6685402-1 {
+  width: 172px;
+  height: 143px;
+  position: absolute;
+  left: 464px;
+  top: 6800px;
+  overflow: hidden;
+}
+.group2 {
+  height: auto;
+  position: absolute;
+  left: 40.13px;
+  top: 14.31px;
+  overflow: visible;
+}
+.hotel-18950881-1 {
+  width: 115px;
+  height: 122px;
+  position: absolute;
+  left: 827px;
+  top: 6810px;
+  overflow: hidden;
+}
+.layer-2 {
+  width: 83.33%;
+  height: 83.33%;
+  position: absolute;
+  right: 8.33%;
+  left: 8.33%;
+  bottom: 8.33%;
+  top: 8.33%;
+  overflow: visible;
+}
+.active-doctors {
+  color: #000000;
+  text-align: left;
+  font-family: "OpenSans-Regular", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  position: absolute;
+  left: 150px;
+  top: 6735px;
+  width: 236px;
+}
+.registered-nurses {
+  color: #000000;
+  text-align: left;
+  font-family: "OpenSans-Regular", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  position: absolute;
+  left: 464px;
+  top: 6735px;
+}
+.available-beds {
+  color: #000000;
+  text-align: left;
+  font-family: "OpenSans-Regular", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  position: absolute;
+  left: 804px;
+  top: 6735px;
+}
+.registered-hospitals {
+  color: #000000;
+  text-align: left;
+  font-family: "OpenSans-Regular", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  position: absolute;
+  left: 1090px;
+  top: 6735px;
+}
+.hospital-3809392-1 {
+  width: 112px;
+  height: 108px;
+  position: absolute;
+  left: 1147px;
+  top: 6815px;
+  overflow: hidden;
+}
+.group3 {
+  height: auto;
+  position: absolute;
+  left: 0px;
+  top: 0px;
+  overflow: visible;
+}
+.have-questions-we-re-here-to-help-you-get-started-with-medi-connect {
+  color: #000000;
+  text-align: left;
+  font-family: "OpenSans-Regular", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  position: absolute;
+  left: 293px;
+  top: 7276px;
+}
+.ellipse-11 {
+  background: #95b772;
+  border-radius: 50%;
+  width: 561px;
+  height: 579px;
+  position: absolute;
+  left: 196px;
+  top: 7395px;
+}
+.ellipse-12 {
+  background: rgba(114, 126, 183, 0.38);
+  border-radius: 50%;
+  width: 297px;
+  height: 281px;
+  position: absolute;
+  left: 653px;
+  top: 7693px;
+}
+.ellipse-10 {
+  background: #95b772;
+  border-radius: 50%;
+  width: 561px;
+  height: 579px;
+  position: absolute;
+  left: 196px;
+  top: 7395px;
+}
+.image-2025-12-18-t-171145-299-1 {
+  border-radius: 71px;
+  width: 998px;
+  height: 665px;
+  position: absolute;
+  left: -32px;
+  top: 7309px;
+  object-fit: cover;
+  aspect-ratio: 998/665;
+}
+.mingcute-phone-fill {
+  width: 59px;
+  height: 59px;
+  position: absolute;
+  left: 693px;
+  top: 8179px;
+  overflow: hidden;
+  aspect-ratio: 1;
+}
+.group4 {
+  width: 83.19%;
+  height: 90.55%;
+  position: absolute;
+  right: 9.04%;
+  left: 7.77%;
+  bottom: 0.43%;
+  top: 9.02%;
+  overflow: visible;
+}
+.mdi-location {
+  width: 60px;
+  height: 60px;
+  position: absolute;
+  left: 1112px;
+  top: 8182px;
+  overflow: visible;
+  aspect-ratio: 1;
+}
+.get-in-touch {
+  color: #679735;
+  text-align: left;
+  font-family: "OpenSans-Bold", sans-serif;
+  font-size: 64px;
+  font-weight: 700;
+  position: absolute;
+  left: 461px;
+  top: 7150px;
+}
+.email-us {
+  color: #53524e;
+  text-align: left;
+  font-family: "OpenSans-Bold", sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  position: absolute;
+  left: 148px;
+  top: 8117px;
+}
+.call-us {
+  color: #53524e;
+  text-align: left;
+  font-family: "OpenSans-Bold", sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  position: absolute;
+  left: 641px;
+  top: 8117px;
+}
+.visit-us {
+  color: #53524e;
+  text-align: left;
+  font-family: "OpenSans-Bold", sans-serif;
+  font-size: 36px;
+  font-weight: 700;
+  position: absolute;
+  left: 1075px;
+  top: 8117px;
+}
+.unnamed-5 {
+  border-style: solid;
+  border-color: #679735;
+  border-width: 1px;
+  width: 494px;
+  height: 357px;
+  position: absolute;
+  left: 862px;
+  top: 7463px;
+  object-fit: cover;
+  aspect-ratio: 494/357;
+}
+.vector22 {
+  width: 4.03%;
+  height: 0.38%;
+  position: absolute;
+  right: 83.19%;
+  left: 12.78%;
+  bottom: 8.08%;
+  top: 91.54%;
+  overflow: visible;
+}
+.for-general-inquiries-info-mediconnect-com-for-support-support-mediconnect-com {
+  color: #000000;
+  text-align: left;
+  font-family: "OpenSans-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: absolute;
+  left: 148px;
+  top: 8275px;
+  width: 230px;
+  height: 81px;
+}
+.for-general-inquiries-info-mediconnect-com-for-support-support-mediconnect-com-span {
+}
+.for-general-inquiries-info-mediconnect-com-for-support-support-mediconnect-com-span2 {
+  text-decoration: underline;
+}
+.headquarters-123-healthcare-street-medical-district-new-delhi-110001-india {
+  color: #000000;
+  text-align: left;
+  font-family: "OpenSans-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: absolute;
+  left: 1088px;
+  top: 8270px;
+}
+.sales-inquiries-91-12345-67890-24-7-support-91-12345-67891 {
+  color: #000000;
+  text-align: left;
+  font-family: "OpenSans-Regular", sans-serif;
+  font-size: 20px;
+  font-weight: 400;
+  position: absolute;
+  left: 641px;
+  top: 8275px;
+  width: 190px;
+  height: 101px;
+}
+.sales-inquiries-91-12345-67890-24-7-support-91-12345-67891-span {
+}
+.sales-inquiries-91-12345-67890-24-7-support-91-12345-67891-span2 {
+  text-decoration: underline;
+}
+.rectangle-41 {
+  background: rgba(103, 151, 53, 0.93);
+  width: 1485px;
+  height: 47px;
+  position: absolute;
+  left: -21px;
+  top: 8915px;
+}
+.rectangle-42 {
+  background: rgba(83, 82, 78, 0.31);
+  opacity: 0.7;
+  width: 1485px;
+  height: 333px;
+  position: absolute;
+  left: 0px;
+  top: 8583px;
+}
+.company-about-us-careers-testimonials-blog-contact {
+  color: #000000;
+  text-align: left;
+  font-family: "OpenSans-Light", sans-serif;
+  font-size: 16px;
+  font-weight: 300;
+  position: absolute;
+  left: 738px;
+  top: 8661px;
+}
+.company-about-us-careers-testimonials-blog-contact-span {
+}
+.company-about-us-careers-testimonials-blog-contact-span2 {
+  list-style-type: disc;
+  padding-left: 1em;
+  text-decoration: underline;
+}
+.product-features-core-functions-workflow-statistics-pricing {
+  color: #000000;
+  text-align: left;
+  font-family: "OpenSans-Light", sans-serif;
+  font-size: 16px;
+  font-weight: 300;
+  position: absolute;
+  left: 557px;
+  top: 8667px;
+}
+.product-features-core-functions-workflow-statistics-pricing-span {
+}
+.product-features-core-functions-workflow-statistics-pricing-span2 {
+  list-style-type: disc;
+  padding-left: 1em;
+  text-decoration: underline;
+}
+.seamless-healthcare-management-simplified-empowering-healthcare-providers-with-innovative-technology-solutions-for-better-patient-care-and-operational-excellence {
+  color: #000000;
+  text-align: left;
+  font-family: "OpenSans-Light", sans-serif;
+  font-size: 16px;
+  font-weight: 300;
+  position: absolute;
+  left: 67px;
+  top: 8694px;
+  width: 462px;
+}
+.resources-documentation-api-reference-help-center-community-webinars {
+  color: #000000;
+  text-align: left;
+  font-family: "OpenSans-Light", sans-serif;
+  font-size: 16px;
+  font-weight: 300;
+  position: absolute;
+  left: 900px;
+  top: 8664px;
+  width: 158px;
+  height: 127px;
+}
+.resources-documentation-api-reference-help-center-community-webinars-span {
+}
+.resources-documentation-api-reference-help-center-community-webinars-span2 {
+  list-style-type: disc;
+  padding-left: 1em;
+  text-decoration: underline;
+}
+.legal-privacy-policy-terms-of-service-hipaa-compliance-security-cookies {
+  color: #000000;
+  text-align: left;
+  font-family: "OpenSans-Light", sans-serif;
+  font-size: 16px;
+  font-weight: 300;
+  position: absolute;
+  left: 1090px;
+  top: 8662px;
+}
+.legal-privacy-policy-terms-of-service-hipaa-compliance-security-cookies-span {
+}
+.legal-privacy-policy-terms-of-service-hipaa-compliance-security-cookies-span2 {
+  list-style-type: disc;
+  padding-left: 1em;
+  text-decoration: underline;
+}
+._2025-medi-connect-all-rights-reserved-made-with-for-healthcare {
+  color: #000000;
+  text-align: left;
+  font-family: "OpenSans-Light", sans-serif;
+  font-size: 16px;
+  font-weight: 300;
+  position: absolute;
+  left: 435px;
+  top: 8927px;
+}
+.mediconnect-2 {
+  width: 110px;
+  height: 95px;
+  position: absolute;
+  left: 54px;
+  top: 36px;
+  overflow: hidden;
+}
+.vector23 {
+  width: 17.11%;
+  height: 19.1%;
+  position: absolute;
+  right: 25.35%;
+  left: 57.54%;
+  bottom: 37.56%;
+  top: 43.34%;
+  overflow: visible;
+}
+.clip-path-group7 {
+  height: auto;
+  position: absolute;
+  left: 20.35px;
+  top: 41.11px;
+  overflow: visible;
+}
+.vector24 {
+  width: 24.24%;
+  height: 26.97%;
+  position: absolute;
+  right: 34.83%;
+  left: 40.93%;
+  bottom: 53.07%;
+  top: 19.96%;
+  overflow: visible;
+}
+.ri-contacts-fill2 {
+  width: 23%;
+  height: 25.31px;
+  position: absolute;
+  right: -177.97%;
+  left: 254.97%;
+  top: 152px;
+  overflow: hidden;
+  aspect-ratio: 1;
+}

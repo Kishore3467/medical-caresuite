@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee 
+         http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd"
+         version="3.1">
+
+    <!-- other servlet mappings already here -->
+
+    <!-- Drug Analyzer Servlet -->
+    <servlet>
+        <servlet-name>drugAnalyzer</servlet-name>
+        <jsp-file>/drugAnalyzer.jsp</jsp-file>
+        <multipart-config>
+            <max-file-size>10485760</max-file-size>        <!-- 10MB -->
+            <max-request-size>20971520</max-request-size>  <!-- 20MB -->
+            <file-size-threshold>0</file-size-threshold>
+        </multipart-config>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>drugAnalyzer</servlet-name>
+        <url-pattern>/drugAnalyzer</url-pattern>
+    </servlet-mapping>
+
+    <!-- Export Report Servlet -->
+    <servlet>
+        <servlet-name>ExportReportServlet</servlet-name>
+        <servlet-class>com.hospital.controller.ExportReportServlet</servlet-class>
+    </servlet>
+    
+    <servlet-mapping>
+        <servlet-name>ExportReportServlet</servlet-name>
+        <url-pattern>/ExportReportServlet</url-pattern>
+    </servlet-mapping>
+    
+    <!-- Session Configuration (optional - add if not already present) -->
+    <session-config>
+        <session-timeout>30</session-timeout>
+    </session-config>
+    
+    <!-- Welcome files (optional - add if not already present) -->
+    <welcome-file-list>
+        <welcome-file>index.jsp</welcome-file>
+        <welcome-file>index.jsp</welcome-file>
+    </welcome-file-list>
+    
+    <!-- Mobile Login Servlet -->
+<servlet>
+    <servlet-name>MobileLoginServlet</servlet-name>
+    <servlet-class>com.hospital.controller.MobileLoginServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>MobileLoginServlet</servlet-name>
+    <url-pattern>/api/mobile/login</url-pattern>
+</servlet-mapping>
+    
+
+</web-app>
